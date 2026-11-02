@@ -1,7 +1,7 @@
 # Polymorphism ...
 
 # print(len('hello'))
-# print(len([1,2,3]))[
+# print(len([1,2,3]))
 
 
 # Method Overriding ..
@@ -18,7 +18,7 @@
 
 # d.sound()
 
-#2 .super()
+# 2 .super()
 
 # class Animal:
 #     def sound(self):
@@ -46,16 +46,16 @@
 
 
 
-# class Add :
-#     def sum(self , *args):
-#         item = 0
-#         for i in args:
-#             item += i
-#         print(item)
+class Add :
+    def sum(self , *args):
+        item = 0
+        for i in args:
+            item += i
+        print(item)
 
-# obj = Add()
-# obj.sum(10,30,20)
-# obj.sum(10,30)
+obj = Add()
+obj.sum(10,30,20)
+obj.sum(10,30)
 
 
 
