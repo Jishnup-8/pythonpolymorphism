@@ -53,9 +53,9 @@ class Add :
             item += i
         print(item)
 
-obj = Add()
-obj.sum(10,30,20)
-obj.sum(10,30)
+# obj = Add()
+# obj.sum(10,30,20)
+# obj.sum(10,30)
 
 
 
